@@ -14,7 +14,7 @@ The repository includes topic-wise learning materials, algorithms, source code, 
 
 - Establish a strong conceptual foundation in Data Structures and Algorithms.
 - Understand algorithm design, implementation, and analysis.
-- Develop programming proficiency using C and C++.
+- Develop programming proficiency using C.
 - Analyse the time and space complexity of algorithms.
 - Apply appropriate data structures to computational problems.
 - Strengthen logical reasoning and problem-solving abilities.
