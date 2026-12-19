@@ -4,7 +4,7 @@
 
 ## About This Repository
 
-This repository is developed as an academic teaching and learning resource for Data Structures and Algorithms using C and C++.
+This repository is developed as an academic teaching and learning resource for Data Structures and Algorithms using C.
 
 It aims to provide a structured approach to understanding fundamental data structures, algorithm design techniques, problem-solving strategies, and computational complexity through conceptual explanations and practical programming implementations.
 
@@ -25,7 +25,6 @@ The repository includes topic-wise learning materials, algorithms, source code, 
 | Technology | Purpose |
 |---|---|
 | C | Procedural programming and data structure implementation |
-| C++ | Procedural and object-oriented programming implementations |
 | Git | Version control |
 | GitHub | Source code management and collaborative learning |
 
