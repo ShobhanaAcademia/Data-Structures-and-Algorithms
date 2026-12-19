@@ -109,7 +109,6 @@ Academic interests include Computer Science education, Artificial Intelligence, 
 ## Contribution and Usage
 
 This repository is intended for academic learning, teaching support, and programming practice.
-
 Students and educators are encouraged to explore the implementations, practise the exercises, and use the resources to strengthen their understanding of Data Structures and Algorithms using C.
 
 ---
