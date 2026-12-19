@@ -1,4 +1,4 @@
-# Data Structures and Algorithms using C and C++
+# Data Structures and Algorithms using C.
 
 **An Academic Learning and Programming Resource**
 
